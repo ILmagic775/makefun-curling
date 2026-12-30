@@ -21,8 +21,13 @@ No build step, no dependencies, no assets — canvas, physics and synth sound in
 ## Run it
 
 ```sh
-node main.ts        # writes the game to out/index.html
+node main.ts        # hands in out/game + out/screenshots + out/dossier.json
 python3 main.py     # or serve it locally at http://127.0.0.1:8766/
 ```
 
 Or just open `game/index.html` in any browser.
+
+`main.ts` copies `game/` and `screenshots/` (aim, sweep and house renders of
+the game) to the output directory and writes `dossier.json` there with
+make.fun's vendored library (`vendor/makefun-game.ts`), the summary the
+judge reads.
